@@ -13,7 +13,7 @@ body{
 
 }
 header{
-    background: url(../Imagenes/im3.png) no-repeat;
+    background: url(imagenes/im3.png) no-repeat;
     background-size: cover;
     height: 100vh;
     flex-direction: column;
@@ -134,7 +134,7 @@ nav a:hover{
     line-height: 1.5rem;
 }
 #academicos{
-    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(../Imagenes/im7.png)no-repeat fixed;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(imagenes/im7.png)no-repeat fixed;
     background-size: cover;
     height: 500px;
     margin: 20px 0;
