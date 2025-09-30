@@ -1,0 +1,216 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+body{
+    font-size: 0px;
+    font-family: sans-serif;
+
+}
+header{
+    background: url(../Imagenes/im3.png) no-repeat;
+    background-size: cover;
+    height: 100vh;
+    flex-direction: column;
+
+}
+#logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 87vh;
+}
+header h1{
+    margin-top: 100px;
+    font-size: 3.5rem;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 15px #000;
+}
+header span{
+    font-size: 1.4rem;
+    color: rgb(22, 68, 194);
+    text-shadow: 0 0 5px #000;
+}
+a{
+    text-decoration: none;
+    color: rgb(229, 255, 0);
+}
+nav{
+    background-color: rgb(0,0,0, 0.7);
+    height: 13vh;
+    display: flex;
+}
+nav a{
+    width: 33.33333%;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: 0.5px solid rgb(188, 12, 188);
+    text-align: center;
+    line-height: 100px;
+    color: aliceblue;
+    letter-spacing: 1pt;
+
+}
+nav a:hover{
+    color: rgb(212, 255, 0);
+}
+.contenido{
+    min-width: 320px;
+
+}
+#yo h1, #laboral h1{
+    font-size: 3rem;
+    color: #000;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#yo{
+    padding: 70px 0px;
+
+}
+#personales{
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 2rem;
+
+}
+#personales img{
+    width: 50%;
+    flex-grow: 1;
+    min-width: 300px;
+    max-width: 750px;
+}
+#personales figcaption{
+    width: 40%;
+    min-width: 300px;
+    font-size: 0.9rem;
+    vertical-align: top;
+    padding-top: 10px;
+    line-height: 1.5rem;
+    flex-grow: 1;
+}
+#personales figcaption::first-letter{
+    font-size: 4rem;
+    float: left;
+    margin-top: 20px;
+}
+#relleno{
+    width: 80%;
+    margin: 0px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    font-size: 0.9rem;
+    text-align: center;
+
+}
+#relleno div{
+    padding: 10px;
+    flex-basis: 33.33333%;
+    min-width: 320px;
+    flex-grow: 1;
+}
+#relleno span{
+    color: rgb(69, 230, 255);
+    font-size: 4rem;
+}
+#relleno p , #laboral p{
+    display: flex;
+    font-size: 1rem;
+    color: black;
+    padding-bottom: 20px;
+    line-height: 1.5rem;
+}
+#academicos{
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(../Imagenes/im7.png)no-repeat fixed;
+    background-size: cover;
+    height: 500px;
+    margin: 20px 0;
+}
+#academicos h1{
+    font-size: 2rem;
+    color: azure;
+    text-align: center;
+    line-height: 500px;
+}
+#laboral{
+    padding-top: 70px;
+    margin-bottom: 50px;
+
+}
+#laboral p{
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 10px;
+}
+#laboral article{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 1%;
+    gap: 1rem;
+
+}
+#laboral img{
+    width: 32%;
+    height: 320px;
+    max-width: 500px;
+    min-width: 300px;
+    flex-grow: 1;
+}
+footer{
+    height: 250px;
+    color: greenyellow;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: green;
+}
+footer>div{
+    height: 210px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+
+
+}
+#redes{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 20%;
+}
+#redes a{
+    font-size: 1.8rem;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+#opciones{
+    display: flex;
+    flex-flow: column wrap;
+    width: 40%;
+    
+}
+#opciones a{
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    font-size: 1.2rem;
+    margin-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
